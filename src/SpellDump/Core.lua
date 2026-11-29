@@ -147,6 +147,40 @@ local function dumpClassicTalents(errors)
 	return out
 end
 
+-- Every filled action slot: what is on the bars and where. Slots 1 to 12 are the main bar, 13 to 24 its second page;
+-- the other bars use the higher slots (see the key bindings below for which key presses which button).
+local function dumpActionBars(errors)
+	local out = {}
+	if not GetActionInfo then errors[#errors + 1] = "GetActionInfo is missing"; return out end
+	for slot = 1, 180 do
+		local kind, id, subType = try(GetActionInfo, slot)
+		if kind then
+			local e = { slot = slot, kind = kind, id = id, subType = subType }
+			if kind == "spell" then
+				e.name = spellName(id)
+			elseif kind == "macro" and GetMacroInfo then
+				local name, _, body = try(GetMacroInfo, id)
+				e.name, e.body = name, body
+			elseif kind == "item" then
+				e.name = (C_Item and C_Item.GetItemNameByID and try(C_Item.GetItemNameByID, id)) or (GetItemInfo and try(GetItemInfo, id))
+			end
+			out[#out + 1] = e
+		end
+	end
+	return out
+end
+
+-- Every key binding that has a key: which command (ACTIONBUTTON1, MULTIACTIONBAR1BUTTON3, ...) each key runs.
+local function dumpBindings(errors)
+	local out = {}
+	if not (GetNumBindings and GetBinding) then errors[#errors + 1] = "GetNumBindings is missing"; return out end
+	for i = 1, (try(GetNumBindings) or 0) do
+		local ok, command, _, key1, key2 = pcall(GetBinding, i)
+		if ok and command and (key1 or key2) then out[#out + 1] = { command = command, key1 = key1, key2 = key2 } end
+	end
+	return out
+end
+
 -- Which functions the trait/talent namespaces really have on this client (the generated types are only partly complete).
 local function apiNames(tbl)
 	local names = {}
@@ -169,6 +203,9 @@ local function run(quiet)
 		spellbook = dumpSpellbook(errors),
 		traits = dumpTraits(errors),
 		classicTalents = dumpClassicTalents(errors),
+		actionBars = dumpActionBars(errors),
+		actionBarPage = GetActionBarPage and try(GetActionBarPage) or nil,
+		bindings = dumpBindings(errors),
 		api = { C_Traits = apiNames(C_Traits), C_ClassTalents = apiNames(C_ClassTalents), C_SpellBook = apiNames(C_SpellBook) },
 		errors = errors,
 	}
@@ -198,6 +235,7 @@ local function run(quiet)
 		print(("|cff33ff99Spell Dump|r: %s (%s): %d spellbook entries (%d passive) in %d lines, %d talent nodes (%d of %d described), %d problems. /reload to save to disk.")
 			:format(tostring(db.meta.character), tostring(class), spells, passives, #db.spellbook, nodes, described, total, #errors))
 		print("|cff33ff99  Active talents:|r " .. (#active > 0 and table.concat(active, ", ") or "none found"))
+		print(("|cff33ff99  Action bars:|r %d filled slots, %d key bindings"):format(#db.actionBars, #db.bindings))
 		for _, e in ipairs(errors) do print("|cffff8800  " .. e .. "|r") end
 	end
 end
