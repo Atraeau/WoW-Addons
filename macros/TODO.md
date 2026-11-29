@@ -6,6 +6,8 @@ All warriors share one set, `warrior.md` (W1 to W10 and WQ). It replaced the sep
 
 - The set is in the game and tested. Check each talent press as that talent is learned (list in the Status section of `warrior.md`).
 - Paladin set (`paladin.md`, character macros on Bastian): in game, being tested while leveling.
+- Mage set (`mage.md`, character macros on Syrinx): matches Wolframite's keys on Mists Classic; being placed and tested while leveling.
+- Once a character has a mount: add a mount clause to its Q macro (WQ, PQ, MQ), as Wolframite's Q does: `/dismount [mounted]`, and the mount on the plain press out of combat (`[nocombat,nomounted]`), with the combat clauses first. WQ is account-wide, so give each warrior's mount its own `/cast` line (a mount a character lacks does nothing), like the racials in W4. Check the 255-character limit.
 - Once dual spec is available: switch to a spec without a talent and check `[known:]` follows it. `/run print(SecureCmdOptionParse("[known:Concussion Blow] yes; no"))` on Atraeau should print no in a spec without Concussion Blow. Already confirmed: learned spells and learned talents are known, unlearned talents are not.
 
 ## Decided
