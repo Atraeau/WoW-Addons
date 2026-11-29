@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Track Switch
+## Notes: Switches minimap tracking between Find Herbs and Find Minerals on a timer
+## Author: kirk.lennstrom@gmail.com
+## Version: 0.1.0
+## SavedVariablesPerCharacter: TrackSwitchDB
+
+Core.lua

@@ -31,6 +31,7 @@ machine-readable (tools can fetch [`api.json`](https://atraeau.github.io/WoW-Add
 | HelloForever | [`src/HelloForever`](src/HelloForever) | Example addon produced by the scaffolder (`/hf`) |
 | WowBagSorter | [`src/WowBagSorter`](src/WowBagSorter) | Bag/bank sorter (originally Classic 1.13; may need 12.0 fixes) |
 | KingsGambit | [`src/KingsGambit`](src/KingsGambit/README.md) | King's Gambit raid loot ledger (inspired by Suicide Kings: keeps what works, fixes what does not); the addon itself is in its `src/` |
+| TrackSwitch | [`src/TrackSwitch`](src/TrackSwitch) | Switches minimap tracking between Find Herbs and Find Minerals every few seconds (`/ts`) |
 | WowApiExport | [`src/WowApiExport`](src/WowApiExport) | Dev tool — dumps the client's own API docs (`/apiexport`) |
 | BTPCompatCheck | [`src/BTPCompatCheck`](src/BTPCompatCheck) | Dev tool — probes which APIs exist on the client (`/btpcheck`) |
 | BlizzThreatPlates | [`vendor/BlizzThreatPlates`](vendor/BlizzThreatPlates) | Patched third-party addon (MIT) — see [PATCHES.md](vendor/BlizzThreatPlates/PATCHES.md) |
