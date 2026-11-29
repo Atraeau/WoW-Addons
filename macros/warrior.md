@@ -19,6 +19,8 @@ One set for every warrior and every spec. A talent ability has its own press in 
 
 Unbind Shift+1 to Shift+6 (Keybindings → Action Bars → Action Bar Page 1 to 6). By default they switch the action bar page, and an unbound Ctrl+Shift+3 to 6 drops the Ctrl and lands on them, flipping the bar instead of firing the macro. With them unbound, Ctrl+Shift+number falls through to the action button like Ctrl+Shift+7 to 10 do. Do this on each character if bindings are saved per character.
 
+Windows also swallows Ctrl+Shift+0 before the game sees it: it is the default keyboard-layout switch hotkey. Turn it off in Settings → Time & language → Typing → Advanced keyboard settings → Input language hot keys → Advanced Key Settings → Change Key Sequence: set Switch Input Language and Switch Keyboard Layout to Not Assigned. Clearing the Chinese IME hotkey (`HKCU\Control Panel\Input Method\Hot Keys\00000104`) alone was not enough.
+
 ## Talent abilities
 
 | Talent | Tree | Press |
