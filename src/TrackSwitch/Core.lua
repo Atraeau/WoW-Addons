@@ -1,20 +1,20 @@
 -- Track Switch
 -- Switches minimap tracking between Find Herbs and Find Minerals every few seconds, so both kinds of node show up.
 --
--- It only switches when it is safe and useful: out of combat, not casting or gathering, alive, and only when the
--- character knows both. If the client refuses the switch (some clients only allow tracking changes from a key press
+-- Each switch triggers the global cooldown, so it only switches while traveling (moving or mounted), out of combat,
+-- not casting or gathering, alive, with no attackable target, and only when the character knows both. If the client refuses the switch (some clients only allow tracking changes from a key press
 -- or click), it says so once and stops.
 --
 --   /ts            show status and the tracking list
 --   /ts on | off   start or stop switching (saved per character)
---   /ts <seconds>  set the interval (1 to 60, default 3)
+--   /ts <seconds>  set the interval (1 to 60, default 7)
 local addonName, ns = ...
 
 TrackSwitchDB = TrackSwitchDB or {}
 
 local HERBS, MINERALS = 2383, 2580 -- spell IDs of Find Herbs and Find Minerals
 local NAMES = { [HERBS] = "Find Herbs", [MINERALS] = "Find Minerals" }
-local DEFAULT_INTERVAL = 3
+local DEFAULT_INTERVAL = 7
 
 local function say(msg) print("|cff33ff99Track Switch|r: " .. msg) end
 
@@ -37,10 +37,14 @@ local function findBoth()
 end
 
 -- Why switching should wait this tick, or nil when it is fine to switch.
+-- Each switch casts a tracking spell, which starts the global cooldown, so it only switches when that cannot get in
+-- the way: while traveling (moving or mounted) and with no attackable target (a target usually means a pull is next).
 local function busy()
 	if InCombatLockdown() or UnitAffectingCombat("player") then return "in combat" end
 	if UnitIsDeadOrGhost("player") then return "dead" end
 	if UnitCastingInfo("player") or UnitChannelInfo("player") then return "casting" end
+	if not (IsMounted() or (GetUnitSpeed("player") or 0) > 0) then return "standing still" end
+	if UnitExists("target") and UnitCanAttack("player", "target") and not UnitIsDead("target") then return "an enemy is targeted" end
 	return nil
 end
 
@@ -95,7 +99,8 @@ frame:RegisterEvent("ADDON_ACTION_FORBIDDEN")
 frame:SetScript("OnEvent", function(_, event, arg1, arg2)
 	if event == "ADDON_LOADED" and arg1 == addonName then
 		if TrackSwitchDB.enabled == nil then TrackSwitchDB.enabled = true end
-		TrackSwitchDB.interval = TrackSwitchDB.interval or DEFAULT_INTERVAL
+		-- 3 was the first default, saved on every character that loaded it: move those to the new default.
+		if TrackSwitchDB.interval == nil or TrackSwitchDB.interval == 3 then TrackSwitchDB.interval = DEFAULT_INTERVAL end
 		start()
 	elseif (event == "ADDON_ACTION_BLOCKED" or event == "ADDON_ACTION_FORBIDDEN") and arg1 == addonName then
 		blocked = true
