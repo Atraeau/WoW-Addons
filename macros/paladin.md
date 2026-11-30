@@ -29,7 +29,7 @@ One set for every paladin and every spec, built for holy healing. Laid out like 
 | 7 | Holy Strike | Repentance | Seal of Wisdom |
 | 8 | Seal of Righteousness (Seal of Command if talented) | Seal of Fury | Righteous Fury |
 | 9 | Exorcism | Hammer of Wrath | Templar's Bulwark |
-| 10 | Divine Favor | Holy Shield | Divine Protection, later Divine Shield |
+| 10 | Divine Favor | Holy Shield | Divine Protection, later Divine Shield (pressed as Shift+0; see P10) |
 | Q | Consecration | Lay on Hands | Holy Wrath |
 
 ## Talent abilities
@@ -115,9 +115,9 @@ The ranged openers, like Charge on the warrior. Templar's Bulwark is where Last 
 ### P10 Divine
 ```
 #showtooltip
-/cast [mod:ctrl,mod:shift,known:Divine Shield] Divine Shield; [mod:ctrl,mod:shift] Divine Protection; [mod:ctrl] Holy Shield; Divine Favor
+/cast [mod:shift,known:Divine Shield] Divine Shield; [mod:shift] Divine Protection; [mod:ctrl] Holy Shield; Divine Favor
 ```
-Divine Favor is pressed every couple of minutes when healing, so it gets the plain press. Divine Protection and Divine Shield are emergencies, so they are on Ctrl+Shift.
+Divine Favor is pressed every couple of minutes when healing, so it gets the plain press. Divine Protection and Divine Shield are emergencies. They are on Shift+0, the one Shift press in the set, because on this PC Windows swallows Ctrl+Shift+0 before the game sees it: a key test showed Ctrl+Shift+4, 8 and 9 arriving but never Ctrl+Shift+0, and reapplying the layout hotkey fix and closing other apps did not bring it back. `[mod:shift]` also matches Ctrl+Shift, so Ctrl+Shift+0 does the same if it ever starts working. Shift+0 has no default binding, so it reaches the 0 button with Shift held.
 
 ### PQ AoE
 ```
@@ -128,7 +128,7 @@ Lay on Hands is where Shield Wall is on the warrior.
 
 ## Status
 
-Drafted from the in-game dump of a level 20 Dwarf paladin and the Wowhead holy raid build (31/7/13). In game on Bastian and being tested while leveling (Divine Protection on Ctrl+Shift+10 confirmed). `[known:]` sees learned talents; whether it follows a dual spec switch is not yet tested. To check:
+Drafted from the in-game dump of a level 20 Dwarf paladin and the Wowhead holy raid build (31/7/13). In game on Bastian and being tested while leveling (Divine Protection on Ctrl+Shift+10 confirmed on 2026-11-29; moved to Shift+0 on 2026-11-30 when Ctrl+Shift+0 stopped reaching the game). `[known:]` sees learned talents; whether it follows a dual spec switch is not yet tested. To check:
 
 - Whether the rank syntax `Holy Light(Rank 2)` still works (it is copied from the existing Holy Light macro). Update the Ctrl ranks as new ranks are learned.
 - Holy Shock on an enemy mouseover.
