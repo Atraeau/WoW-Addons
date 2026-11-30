@@ -100,32 +100,37 @@ The guides rate Mage + Druid as middling (B tier, "situational"), but it plays s
 - The mage brings water for both, Arcane Intellect, Polymorph for an extra mob, and Amplify Magic on the druid for bigger heals. The druid brings heals, Innervate, Mark of the Wild and Thorns.
 - Frostbite is fine here: frozen mobs on the bear do no harm.
 
-### Dire Maul solo (Frost/Fire, Frost 31 / Fire 20)
+### Dire Maul East lashers (Frost/Fire Flamestrike hybrid, Frost 31 / Fire 20)
 
-A respec for level 55–60 farming. Ignite only comes from Fire crits, so the Fire half is built around Scorch: Incineration adds Scorch crit, Improved Scorch stacks Fire vulnerability (+3% per stack, up to 5), and each crit starts an Ignite.
+A respec for farming the Whip Lasher packs in the Warpwood Quarter at level 55–60, with Herbalism 280 or more (the herbs are much of the value). It follows the vanilla Nostalrius lasher guide: burst each pack with Frost Nova, Flamestrike and Cone of Cold, then finish with Arcane Explosion. Flamestrike crits start Ignites. Forever weakened the slows the Blizzard kite relies on (Improved Blizzard slows 15/25/40%, down from 30/50/65%, and Cone of Cold's bigger slow reaches only the first 4 targets), so a burst that does not need slows suits it better.
 
-| Tree | Row | Picks |
-|---|---|---|
-| Frost | 1 | Precision 3, Improved Frostbolt 2 |
-| Frost | 2 | Improved Frost Nova 2, Permafrost 3, Frostbite 3 |
-| Frost | 3 | Improved Blizzard 3, Frost Channeling 3, Ice Lance |
-| Frost | 4 | Arctic Reach 2, Ice Block, Shatter 3 |
-| Frost | 5 | Improved Cone of Cold 3, Cold Snap |
-| Frost | 7 | Ice Barrier |
-| Fire | 1 | Incineration 5 |
-| Fire | 2 | Ignite 5 |
-| Fire | 3 | Burning Soul 3, Improved Flamestrike 2 (or Flame Throwing 2 if Flamestrike sees little use) |
-| Fire | 4 | Improved Scorch 3, Master of Elements 2 |
+| Tree | Row | Picks | Why |
+|---|---|---|---|
+| Frost | 1 | Precision 3, Frost Warding 2 | Fewer resists (the guide's Elemental Precision); bigger Ice Barrier |
+| Frost | 2 | Improved Frost Nova 2, Permafrost 3, Ice Shards 5 | More Novas; bigger Cone of Cold crits |
+| Frost | 3 | Frost Channeling 3, Ice Lance | Mana; Ice Lance opens Fingers of Frost |
+| Frost | 4 | Arctic Reach 2, Ice Block, Shatter 3 | Bigger Nova and Cone of Cold; more crits on the frozen pack |
+| Frost | 5 | Improved Cone of Cold 3, Cold Snap, Fingers of Frost 1 | A second Nova; a spell that treats the pack as frozen |
+| Frost | 7 | Ice Barrier | |
+| Fire | 1 | Incineration 5 | Opens row 2 |
+| Fire | 2 | Ignite 5, Flame Throwing 2 | Flamestrike crits burn; cast from further back |
+| Fire | 3 | Improved Flamestrike 3, Burning Soul 3 | +15% Flamestrike crit; no lost cast time when hit |
+| Fire | 4 | Master of Elements 2 | Mana back on Fire and Frost crits |
 
-The alternative is Frost 30 / Fire 21: Blast Wave instead of Ice Barrier. That deals more damage but is less safe solo.
+No Arcane Concentration and no Improved Blizzard. Blast Wave (Frost 30 / Fire 21, no Ice Barrier) hits harder but is less safe solo.
 
-None of the Forever guides cover a Frost/Fire hybrid or Dire Maul farming; this one is our own. Method's max-level "Dungeon AoE + ST Blend" uses Arcane Concentration, Missile Barrage, Incineration and Improved Cone of Cold instead.
+Per pack (about 7 to 10 lashers):
+1. Full health and mana, buffs up (Dampen Magic against their shadow attacks), a mana gem ready.
+2. Pull and let them bunch, Frost Nova.
+3. Step back out of melee but inside Cone of Cold range.
+4. Flamestrike the pack, with Cone of Cold timed to land as it hits.
+5. Spam Arcane Explosion to finish. Cold Snap for a second Nova if it goes wrong; Ice Block, Blink.
 
-Sources (November 2026): [Method](https://www.method.gg/wow-forever/class-guides/frost-mage/talents), [ConquestCapped leveling](https://conquestcapped.com/guides/wow-forever/wow-forever-mage-leveling/), [GrindClassic](https://grindclassic.com/wow-forever/leveling/mage/frost/), [Mobalytics duos](https://mobalytics.gg/wow-forever/profile/whiter/tier-lists/best-leveling-duos-in-wow-forever-duo-tier-list), [MMOGAH duos](https://www.mmogah.com/news/wow-forever/wow-forever-duo-leveling-tier-list-best-class-combos-for-pve-pvp).
+Avoid the elite lashers (Phase Lasher, Fel Lash, Death Lash). The guide wanted at least 2,000 health and 3,500 mana at level 52, and says at 60 any normal spec kills them. Gold claims (60–100 an hour with Herbalism; 100–200 an hour for jump runs) are unverified. The Forever guides do not cover this hybrid; it is the vanilla build mapped onto Forever's tree. This spec would get its own macro set, with Flamestrike on a plain press.
 
-- Single target (elites, bosses): Scorch to 5 vulnerability stacks, then alternate Scorch and Fire Blast. Frost Nova and Ice Lance if it closes in.
-- Packs: the Frost pack loop, with Flamestrike crits igniting on the vulnerability stacks.
-- Scorch is a Ctrl+Shift press in the leveling set, which is awkward to cast five times in a row. This spec gets its own macro set, with Scorch on a plain or Ctrl press.
+Sources:
+- Leveling (November 2026): [Method](https://www.method.gg/wow-forever/class-guides/frost-mage/talents), [ConquestCapped leveling](https://conquestcapped.com/guides/wow-forever/wow-forever-mage-leveling/), [GrindClassic](https://grindclassic.com/wow-forever/leveling/mage/frost/), [Mobalytics duos](https://mobalytics.gg/wow-forever/profile/whiter/tier-lists/best-leveling-duos-in-wow-forever-duo-tier-list), [MMOGAH duos](https://www.mmogah.com/news/wow-forever/wow-forever-duo-leveling-tier-list-best-class-combos-for-pve-pvp).
+- Dire Maul East: [Nostalrius lasher guide (vanilla 1.12, 2016)](https://forum.nostalrius.org/viewtopic.php?f=44&t=39781), [WarcraftMaps (Forever)](https://warcraftmaps.com/gold/farms/mage-dire-maul-east-lashers), [RankedBoost (Forever)](https://rankedboost.com/world-of-warcraft/forever/gold-farming/mage/), [NoobToBoss (Classic)](https://noobtoboss.com/wow-classic-mage-gold-farming-guide/).
 
 ## Macros
 
