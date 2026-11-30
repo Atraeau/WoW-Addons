@@ -1,68 +1,66 @@
 # Mage macros (WoW Forever)
 
-Syrinx's set, laid out like Wolframite's bars on Mists Classic (Grobbulus) so the same spell is on the same key in both games. Where Forever lacks Wolframite's spell, the nearest Forever spell takes the key.
+Syrinx's frost set, built for pulling big packs and killing them with AoE (Frost Nova, Blizzard, Cone of Cold, Arcane Explosion). It follows Wolframite's keys on Mists Classic (Grobbulus) where that still makes sense.
+
+This set is spec-specific: it has no presses for Fire talents (Pyroblast, Blast Wave, Combustion) or for Arcane Power, Arcane Blast and Arcane Wrath. That leaves the Ctrl presses free for lower ranks. Another spec would get its own set.
 
 ## Rules
 
-- Keys are 1 to 0 and Q only, like the warrior and paladin sets (the keyboard has no - or =).
+- Keys are 1 to 0 and Q only, like the warrior and paladin sets.
 - Unmodified press is the primary ability. `[mod:ctrl]` is the secondary. Ctrl+Shift (`[mod:ctrl,mod:shift]`, first in the line) is for situational abilities only.
-- Same key as Wolframite wherever Forever has the spell, except that Frostbolt and Fireball, the leveling nukes, take plain 2 and plain 6.
+- Downranks are `Spell(Rank 1)`: the cheapest version, for when the effect matters and the damage does not (a snare, a slow, a root, tagging a mob). Forever keeps ranks, so this works here.
 - Every ability used in combat gets a press, including talents and spells not yet learned (a press does nothing until then). Buffs set up before a fight (armors, Arcane Intellect, Amplify and Dampen Magic), conjures, Slow Fall, Walk on Air and Read Leyline are clicked.
 - A macro body is 255 characters at most. Names are 16 characters or fewer; use the `?` icon so `#showtooltip` picks the icon.
 - Character macros on Syrinx. Every name starts with M.
-- Forever still has spell ranks, so `Blizzard(Rank 1)` works here (it does not on Mists).
 
 ## Layout
 
 | Key | Plain | Ctrl | Ctrl+Shift | Wolframite (plain / Ctrl) |
 |---|---|---|---|---|
-| 1 | Arcane Missiles | Arcane Power | Arcane Wrath | same |
-| 2 | Frostbolt | Cold Snap | Arcane Blast | Arcane Blast / Icy Veins |
+| 1 | Arcane Missiles | Ice Lance | | Arcane Missiles / Arcane Power |
+| 2 | Frostbolt | Frostbolt, Rank 1 | Cold Snap | Arcane Blast / Icy Veins |
 | 3 | Remove Lesser Curse | Ice Block | Fire Ward | Spellsteal / Ice Block |
 | 4 | Blizzard | Blizzard, Rank 1 | Frost Ward | same |
 | 5 | Counterspell | Polymorph | | same |
-| 6 | Fireball | Fire Blast | Pyroblast | Fire Blast / Mirror Image |
+| 6 | Fireball | Fire Blast | Scorch | Fire Blast / Mirror Image |
 | 7 | Ice Barrier | Presence of Mind | Mana Shield | same |
-| 8 | Arcane Explosion | Blast Wave | Combustion | Arcane Explosion / Berserking |
+| 8 | Arcane Explosion | Arcane Explosion, Rank 1 | | Arcane Explosion / Berserking |
 | 9 | Blink | Evocation | | same |
-| 0 | Flamestrike | Shoot (wand) | Scorch | same |
-| Q | Frost Nova | Ice Lance | Cone of Cold | Frost Nova / Combustion (and mounts) |
+| 0 | Flamestrike | Shoot (wand) | | same |
+| Q | Frost Nova, Rank 1 | Cone of Cold | Cone of Cold, Rank 1 | Frost Nova, Rank 1 / Combustion |
 
-Where it differs from Wolframite:
-- 2 and 6: Frostbolt and Fireball take the plain press, since they are pressed most while leveling. Arcane Blast (a talent) moves to Ctrl+Shift+2 and Fire Blast to Ctrl+6.
-- Ctrl+2: Cold Snap for Icy Veins (the Frost cooldown).
-- 3: Remove Lesser Curse for Spellsteal (the mage's dispel).
-- Ctrl+8: Blast Wave for Berserking (Syrinx's race has no combat racial; Blast Wave is AoE next to Arcane Explosion).
-- Ctrl+Q: Ice Lance follows Frost Nova on the same key (freeze, then Ice Lance). Combustion moves to Ctrl+Shift+8 and Scorch to Ctrl+Shift+0, with the other Fire spells.
+- Ctrl+2: Frostbolt Rank 1 is the cheap snare for kiting and for pulling a mob into the pack.
+- Ctrl+4: Blizzard Rank 1 tags the pack and slows it (with the slowing talent) for little mana. Plain Blizzard does the killing.
+- Ctrl+8: Arcane Explosion Rank 1 finishes off low mobs cheaply.
+- Q: Frost Nova Rank 1 roots for the same time as the top rank and costs less, as on Wolframite. Cone of Cold is on Ctrl+Q, the next press of the pack rotation; its Rank 1 on Ctrl+Shift+Q is the cheap slow.
+- Ctrl+1: Ice Lance, for shatter hits on frozen targets and for casting on the move.
+- Ctrl+Shift+2: Cold Snap resets Frost Nova, Cone of Cold, Ice Barrier and Ice Block when a pull goes wrong.
+- 6: Fireball for mobs immune to Frost, with Fire Blast and Scorch beside it.
 
 ## Talent abilities
 
 | Talent | Tree | Press |
 |---|---|---|
-| Arcane Power | Arcane (bottom) | Ctrl+1 |
-| Arcane Wrath | Arcane | Ctrl+Shift+1 |
-| Arcane Blast | Arcane | Ctrl+Shift+2 |
-| Presence of Mind | Arcane | Ctrl+7 |
-| Cold Snap | Frost | Ctrl+2 |
+| Ice Lance | Frost | Ctrl+1 |
+| Cold Snap | Frost | Ctrl+Shift+2 |
 | Ice Block | Frost | Ctrl+3 |
 | Ice Barrier | Frost (bottom) | 7 |
-| Ice Lance | Frost | Ctrl+Q |
-| Pyroblast | Fire | Ctrl+Shift+6 |
-| Blast Wave | Fire | Ctrl+8 |
-| Combustion | Fire (bottom) | Ctrl+Shift+8 |
+| Presence of Mind | Arcane | Ctrl+7 (a frost build can reach it) |
+
+Left out (other specs): Arcane Power, Arcane Blast, Arcane Wrath, Pyroblast, Blast Wave, Combustion.
 
 ## Macros
 
 ### M1 Missiles
 ```
 #showtooltip
-/cast [mod:ctrl,mod:shift] Arcane Wrath; [mod:ctrl] Arcane Power; Arcane Missiles
+/cast [mod:ctrl] Ice Lance; Arcane Missiles
 ```
 
 ### M2 Frostbolt
 ```
 #showtooltip
-/cast [mod:ctrl,mod:shift] Arcane Blast; [mod:ctrl] Cold Snap; Frostbolt
+/cast [mod:ctrl,mod:shift] Cold Snap; [mod:ctrl] Frostbolt(Rank 1); Frostbolt
 ```
 
 ### M3 Decurse
@@ -88,7 +86,7 @@ Pressing 3 again while in Ice Block breaks out of it, as on Wolframite.
 ### M6 Fireball
 ```
 #showtooltip
-/cast [mod:ctrl,mod:shift] Pyroblast; [mod:ctrl] Fire Blast; Fireball
+/cast [mod:ctrl,mod:shift] Scorch; [mod:ctrl] Fire Blast; Fireball
 ```
 
 ### M7 Barrier
@@ -100,7 +98,7 @@ Pressing 3 again while in Ice Block breaks out of it, as on Wolframite.
 ### M8 Explosion
 ```
 #showtooltip
-/cast [mod:ctrl,mod:shift] Combustion; [mod:ctrl] Blast Wave; Arcane Explosion
+/cast [mod:ctrl] Arcane Explosion(Rank 1); Arcane Explosion
 ```
 
 ### M9 Blink
@@ -112,15 +110,15 @@ Pressing 3 again while in Ice Block breaks out of it, as on Wolframite.
 ### M10 Flamestrike
 ```
 #showtooltip
-/cast [mod:ctrl,mod:shift] Scorch; [mod:ctrl] Shoot; Flamestrike
+/cast [mod:ctrl] Shoot; Flamestrike
 ```
 
 ### MQ Nova
 ```
 #showtooltip
-/cast [mod:ctrl,mod:shift] Cone of Cold; [mod:ctrl] Ice Lance; Frost Nova
+/cast [mod:ctrl,mod:shift] Cone of Cold(Rank 1); [mod:ctrl] Cone of Cold; Frost Nova(Rank 1)
 ```
 
 ## Status
 
-Drafted from SpellDump of Syrinx (level 8) and Wolframite (level 80, Mists Classic). In game on Syrinx, being tested while leveling. At level 8 only Fire Blast, Frostbolt, Fireball, Arcane Missiles, Polymorph and Shoot are learned, so most presses do nothing yet.
+Frost set drafted from SpellDump of Syrinx (level 8) and Wolframite (level 80, Mists Classic). At level 8 only Fire Blast, Frostbolt, Fireball, Arcane Missiles, Polymorph and Shoot are learned, so most presses do nothing yet. Each Rank 1 press works as soon as the spell is learned.
