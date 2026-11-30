@@ -53,9 +53,9 @@ Left out (other specs): Arcane Power, Arcane Blast, Arcane Wrath, Pyroblast, Bla
 
 Both builds come from Syrinx's SpellDump of Forever's talent trees, which differ from vanilla: Frost has Ice Lance, Fingers of Frost and Winter's Chill, and Ice Barrier is at the bottom. Assumed: 5 points open each row and the level cap is 60. The dump has no prerequisite arrows, so if an arrow blocks a pick in game, swap it with the next pick in the same row.
 
-### Frost leveling (AoE)
+### Frost leveling (Frost 33 / Arcane 18)
 
-Single target until Blizzard comes in at about level 20. Packs from about 30, with Ice Barrier at 40.
+Single target until Blizzard comes in at about level 20. Packs from about 30, with Ice Barrier at 40. After 40 the points go to Arcane for mana (Arcane Concentration first), the same split as GrindClassic's Forever build. Mana is what limits solo grinding and duo damage, more than a little extra Frost damage.
 
 | Level | Talent | Why |
 |---|---|---|
@@ -73,16 +73,32 @@ Single target until Blizzard comes in at about level 20. Packs from about 30, wi
 | 37–38 | Fingers of Frost 2/2 | Free shatter windows |
 | 39 | Improved Cone of Cold 1/3 | Reaches 30 points for the bottom row |
 | 40 | Ice Barrier | Absorb shield, +15% Frost damage, no pushback |
-| 41–42 | Improved Cone of Cold 3/3 | Stronger pack finisher |
-| 43–45 | Permafrost 3/3 | Longer, stronger slows |
-| 46–50 | Ice Shards 5/5 | Bigger Frost crits |
-| 51–55 | Winter's Chill 5/5 | Boosts Cone of Cold |
-| 56–57 | Frost Warding 2/2 | Frost complete (46 points) |
-| 58–60 | Incineration (Fire row 1) | Ice Lance crit; all 5 points if the cap is higher |
+| 41–43 | Arcane Resilience 3/3 | Armor from Intellect (Arcane row 1) |
+| 44–45 | Wand Specialization 2/2 | Finish mobs without spending mana |
+| 46–50 | Arcane Concentration 5/5 | Clearcasting: free damage spells |
+| 51–52 | Missile Barrage 2/2 | Frostbolt procs free, faster Arcane Missiles |
+| 53–54 | Arcane Subtlety 2/2 | Lower target resistances, less Arcane threat |
+| 55 | Arcane Blast | Reaches 15 Arcane points for row 4 |
+| 56–58 | Arcane Meditation 3/3 | Mana regeneration while casting |
+| 59–60 | Improved Cone of Cold 3/3 | Frost 33 |
 
-If you fight mobs above your level often, take Precision at 15–17, before Improved Frost Nova.
+Swaps:
+- Mobs above your level: take Precision at 15–17, before Improved Frost Nova.
+- Mostly solo AoE: drop Frostbite. Its random freezes split a pack you are kiting (ConquestCapped's AoE build skips it). Mostly questing or duo: keep it.
+- Ice Shards: the questing guides take it at 15–28. To fit it, drop Frostbite (and Permafrost, which this order leaves out).
 
 Pack loop: gather 3–6 mobs (Frostbolt Rank 1 tags cheaply), Frost Nova when they stack on you, step back, Blizzard, Cone of Cold as they arrive, Nova again, finish with Blizzard or Arcane Explosion. Ice Lance anything frozen. Bad pull: Cold Snap for a second Nova, Blink, Ice Block.
+
+To check at 24: ConquestCapped lists a Frost Blast slow from level 24. If the trainer has it, it needs a press.
+
+### Duo with a druid
+
+The guides rate Mage + Druid as middling (B tier, "situational"), but it plays safely: from level 20 the bear gathers and holds packs while the mage casts Blizzard.
+
+- Threat is the mage's problem: Frost Channeling cuts Frost threat by 30%, so keep it at 24–26.
+- Frost Nova only once the pack is stacked on the bear, so mobs are not rooted out of Swipe.
+- The mage brings water for both, Arcane Intellect, Polymorph for an extra mob, and Amplify Magic on the druid for bigger heals. The druid brings heals, Innervate, Mark of the Wild and Thorns.
+- Frostbite is fine here: frozen mobs on the bear do no harm.
 
 ### Dire Maul solo (Frost/Fire, Frost 31 / Fire 20)
 
@@ -102,6 +118,10 @@ A respec for level 55–60 farming. Ignite only comes from Fire crits, so the Fi
 | Fire | 4 | Improved Scorch 3, Master of Elements 2 |
 
 The alternative is Frost 30 / Fire 21: Blast Wave instead of Ice Barrier. That deals more damage but is less safe solo.
+
+None of the Forever guides cover a Frost/Fire hybrid or Dire Maul farming; this one is our own. Method's max-level "Dungeon AoE + ST Blend" uses Arcane Concentration, Missile Barrage, Incineration and Improved Cone of Cold instead.
+
+Sources (November 2026): [Method](https://www.method.gg/wow-forever/class-guides/frost-mage/talents), [ConquestCapped leveling](https://conquestcapped.com/guides/wow-forever/wow-forever-mage-leveling/), [GrindClassic](https://grindclassic.com/wow-forever/leveling/mage/frost/), [Mobalytics duos](https://mobalytics.gg/wow-forever/profile/whiter/tier-lists/best-leveling-duos-in-wow-forever-duo-tier-list), [MMOGAH duos](https://www.mmogah.com/news/wow-forever/wow-forever-duo-leveling-tier-list-best-class-combos-for-pve-pvp).
 
 - Single target (elites, bosses): Scorch to 5 vulnerability stacks, then alternate Scorch and Fire Blast. Frost Nova and Ice Lance if it closes in.
 - Packs: the Frost pack loop, with Flamestrike crits igniting on the vulnerability stacks.
