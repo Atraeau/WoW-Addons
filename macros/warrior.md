@@ -109,8 +109,11 @@ Challenging Shout is an emergency taunt, so it is on Ctrl+Shift.
 ### WQ AoE
 ```
 #showtooltip
-/cast [mod:ctrl,stance:1] Retaliation; [mod:ctrl,stance:2] Shield Wall; [mod:ctrl,stance:3] Recklessness; [stance:3] Whirlwind; Thunder Clap
+/dismount [mounted]
+/cast [nocombat,nomounted] Dire Wolf
+/cast [mod:ctrl,stance:1] Retaliation; [mod:ctrl,stance:2] Shield Wall; [mod:ctrl,stance:3] Recklessness; [stance:3,combat] Whirlwind; [combat] Thunder Clap
 ```
+Q also mounts and dismounts. Mounted, it dismounts. Out of combat and unmounted, it casts the mount. The AoE clauses on the plain press need `combat`, or the same press would cast Thunder Clap right after the mount. The mount is its own `/cast` line (`Dire Wolf` for Morla); a mount a character lacks does nothing, so add each warrior's mount as another line. 226 of 255 characters. Plain `#showtooltip` follows the first `/cast` line: the icon is the mount out of combat, and a question mark in combat or on a warrior without that mount. That is accepted; a full conditional tooltip (as in W4) does not fit in 255 characters.
 
 ## Status
 
