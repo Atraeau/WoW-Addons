@@ -10,7 +10,7 @@ One set for every warrior and every spec. A talent ability has its own press in 
 - When already in that stance, Ctrl fires an ability unique to that stance.
 - Slot 4 is always Sunder Armor unmodified.
 - Each ability lives on one button only (Whirlwind is on Q).
-- Talents belong to a tree, not a spec: any build can take the upper talents of another tree. So every talent ability gets its own press, the same for all builds. Only the bottom talents of each tree (Shield Slam, Mortal Strike, Bloodthirst) can never be taken together, so they share plain 2, picked with `[known:]`.
+- Talents belong to a tree, not a spec: any build can take the upper talents of another tree. So every talent ability gets its own press, the same for all builds. The bottom talents of each tree (Shield Slam, Mortal Strike, Bloodthirst) can never be taken together, so they share plain 2, picked with `[known:]`. Concussion Blow and Spearing Strike share Ctrl+6 the same way: our builds never take both, and a build that did would get Concussion Blow.
 - A macro body is 255 characters at most; the game cuts off anything past that. Check with a character count when adding lines.
 - Macro names are 16 characters or fewer. Use the `?` icon so `#showtooltip` picks the icon.
 - Macros are account-wide (the warriors are on separate servers). Every name starts with W.
@@ -28,7 +28,7 @@ Windows also swallows Ctrl+Shift+0 before the game sees it: it is the default ke
 | Shield Slam / Mortal Strike / Bloodthirst | Prot / Arms / Fury (bottom) | 2 |
 | Sweeping Strikes | Arms | Ctrl+4 in Battle |
 | Death Wish | Fury | Ctrl+Shift+3 |
-| Spearing Strike | Arms | Ctrl+Shift+5 |
+| Spearing Strike | Arms | Ctrl+6 |
 | Concussion Blow | Prot | Ctrl+6 |
 | Piercing Howl | Fury | Ctrl+Shift+6 |
 | Last Stand | Prot | Ctrl+Shift+9 |
@@ -69,15 +69,15 @@ Each racial is its own line (`Eureka!` for Atraeau, `Blood Fury` for Morla). A r
 ### W5 Interrupt
 ```
 #showtooltip
-/cast [mod:ctrl,mod:shift] Spearing Strike; [mod:ctrl] Intimidating Shout; [stance:3] Pummel; Shield Bash
+/cast [mod:ctrl,mod:shift] Intimidating Shout; [mod:ctrl] Slam; [stance:3] Pummel; Shield Bash
 ```
 
 ### W6 Demo Shout
 ```
 #showtooltip
-/cast [mod:ctrl,mod:shift] Piercing Howl; [mod:ctrl] Concussion Blow; Demoralizing Shout
+/cast [mod:ctrl,mod:shift] Piercing Howl; [mod:ctrl,known:Concussion Blow] Concussion Blow; [mod:ctrl] Spearing Strike; Demoralizing Shout
 ```
-Concussion Blow is on Ctrl in every stance.
+Ctrl is Concussion Blow with that talent, and Spearing Strike (Battle Stance) without it.
 
 ### W7 Cleave
 ```
@@ -89,7 +89,7 @@ Ctrl+Shift casts Victory Rush in every stance. Rend works only in Battle and Def
 ### W8 Heroic Strike
 ```
 #showtooltip
-/cast [mod:ctrl,mod:shift] Slam; [mod:ctrl] Battle Shout; Heroic Strike
+/cast [mod:ctrl] Battle Shout; Heroic Strike
 ```
 
 ### W9 Charge
@@ -98,6 +98,14 @@ Ctrl+Shift casts Victory Rush in every stance. Rend works only in Battle and Def
 /cast [mod:ctrl,mod:shift] Last Stand; [mod:ctrl] Hamstring; [stance:3] Intercept; Charge
 ```
 With the Vanguard talent, Charge works in Defensive Stance too.
+
+### W9 DPS (a spec without Vanguard)
+```
+#showtooltip [mod:ctrl] Hamstring; [stance:3] Intercept; Charge
+/click [nomod,nostance:3] MultiBarBottomRightButton4 LeftButton 0
+/cast [mod:ctrl] Hamstring; [stance:3] Intercept
+```
+On a character whose other spec has Vanguard, `/cast Charge` fails with "spell not learned" in the spec without it (seen on Morla), and `/cast 11578` does nothing. The name resolves to spell 1240289, the Vanguard version. This is reported on the Blizzard forums (https://us.forums.blizzard.com/en/wow/t/warrior-macro-charge-bug/2427546), where logging out and back in usually clears it, though `/reload` does not; try that before using this macro. This macro clicks a Charge button dragged from the spellbook instead, so Charge must stay on that button (`MultiBarBottomRightButton4` for Morla; hover it and type `/dump GetMouseFoci()[1]:GetName()` to find another). Put it on slot 9 in that spec; the Vanguard spec keeps W9.
 
 ### W10 Bloodrage
 ```
@@ -115,9 +123,47 @@ Challenging Shout is an emergency taunt, so it is on Ctrl+Shift.
 ```
 Q also mounts and dismounts. Mounted, it dismounts. Out of combat and unmounted, it casts the mount. The AoE clauses on the plain press need `combat`, or the same press would cast Thunder Clap right after the mount. The mount is its own `/cast` line (`Dire Wolf` for Morla); a mount a character lacks does nothing, so add each warrior's mount as another line. 226 of 255 characters. Plain `#showtooltip` follows the first `/cast` line: the icon is the mount out of combat, and a question mark in combat or on a warrior without that mount. That is accepted; a full conditional tooltip (as in W4) does not fit in 255 characters.
 
+## Two-hander DPS talents (32 Arms / 19 Fury)
+
+Mostly dungeons, also usable in PvP. All 51 points. Take them top to bottom; Arms first, then Fury.
+
+### Arms (32)
+
+| Done | Talent | Points | Total in Arms |
+|---|---|---|---|
+| ☐ | Improved Heroic Strike | 3 | 3 |
+| ☐ | Improved Rend | 3 | 6 |
+| ☐ | Improved Tactical Mastery | 3 | 9 |
+| ☐ | Improved Overpower | 2 | 11 |
+| ☐ | Anger Management | 1 | 12 |
+| ☐ | Deep Wounds | 3 | 15 |
+| ☐ | Impale | 2 | 17 |
+| ☐ | Two-Handed Weapon Specialization | 3 | 20 |
+| ☐ | Spearing Strike | 1 | 21 |
+| ☐ | Weaponmaster | 5 | 26 |
+| ☐ | Sweeping Strikes | 1 | 27 |
+| ☐ | Bloodthrill | 2 | 29 |
+| ☐ | Improved Slam | 2 | 31 |
+| ☐ | Mortal Strike | 1 | 32 |
+
+### Fury (19)
+
+| Done | Talent | Points | Total in Fury |
+|---|---|---|---|
+| ☐ | Cruelty | 5 | 5 |
+| ☐ | Unbridled Wrath | 5 | 10 |
+| ☐ | Enrage | 5 | 15 |
+| ☐ | Piercing Howl | 1 | 16 |
+| ☐ | Improved Execute | 2 | 18 |
+| ☐ | Reckless Swings | 1 | 19 |
+
+If runners and peeling are rarely a problem, put the Piercing Howl point in Blood Craze instead.
+
+Talent effects are from talentsforever.com (game build 1.60.1.71619). The build is close to the Arms build raiders run on Warcraft Logs; it has not been checked against dungeon or PvP data.
+
 ## Status
 
-Tested in game on WoW Forever and working. `[known:]` works on Forever. Still to see once learned:
+Tested in game on WoW Forever and working. `[known:]` works on Forever. The W5, W6 and W8 changes of 2026-12-29 (Slam on Ctrl+5, Spearing Strike on Ctrl+6, Intimidating Shout on Ctrl+Shift+5) are in game but not yet confirmed in both specs. Still to see once learned:
 
 - The talent presses for talents not yet taken (Mortal Strike, Bloodthirst, Sweeping Strikes, Death Wish, Spearing Strike, Piercing Howl, Last Stand, Reckless Swings), including whether Sweeping Strikes needs Battle Stance.
 - Pummel, Whirlwind and Recklessness need a higher level, so those spots do nothing until learned.
