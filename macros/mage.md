@@ -57,41 +57,43 @@ Every combat ability has a press, including the Fire and Arcane talents a frost 
 
 ## Talent builds
 
-Both builds come from Syrinx's SpellDump of Forever's talent trees, which differ from vanilla: Frost has Ice Lance, Fingers of Frost and Winter's Chill, and Ice Barrier is at the bottom. Assumed: 5 points open each row and the level cap is 60. The dump has no prerequisite arrows, so if an arrow blocks a pick in game, swap it with the next pick in the same row.
+The builds come from Syrinx's SpellDump of Forever's talent trees, which differ from vanilla: Frost has Ice Lance, Fingers of Frost and Winter's Chill, and Ice Barrier is at the bottom. Assumed: 5 points open each row and the level cap is 60. The dump has no prerequisite arrows, so if an arrow blocks a pick in game, swap it with the next pick in the same row.
 
-### Frost leveling (Frost 33 / Arcane 18)
+### Frost kiting build (leveling)
 
-Single target until Blizzard comes in at about level 20. Packs from about 30, with Ice Barrier at 40. After 40 the points go to Arcane for mana (Arcane Concentration first), the same split as GrindClassic's Forever build. Mana is what limits solo grinding and duo damage, more than a little extra Frost damage.
+Syrinx kites packs with Blizzard while the druid partner hits them as a cat. No Frostbite: random freezes split a pack. Assumes 2 extra points from legacy talents (2/5 Talented), so level 24 has 17 points.
 
-| Level | Talent | Why |
+**At level 24 (17 points), filled in this order:**
+
+| Order | Talent | Points | Total |
+|---|---|---|---|
+| 1 | Improved Frostbolt | 5/5 | 5 |
+| 2 | Precision | 3/3 | 8 |
+| 3 | Improved Frost Nova | 2/2 | 10 |
+| 4 | Permafrost | 3/3 | 13 |
+| 5 | Improved Blizzard | 3/3 | 16 |
+| 6 | Frost Channeling | 1/3 | 17 |
+
+**After that, one point per level:**
+
+| Level | Talent | Frost total |
 |---|---|---|
-| 10–14 | Improved Frostbolt 5/5 | Faster Frostbolt for single-target questing |
-| 15–16 | Improved Frost Nova 2/2 | Nova back sooner, for gathering packs |
-| 17–19 | Frostbite 3/3 | Chills can freeze targets: safety and shatters |
-| 20–22 | Improved Blizzard 3/3 | Blizzard slows the pack: the core of AoE |
-| 23 | Ice Lance | Damage on the move, triple damage on frozen targets |
-| 24–26 | Frost Channeling 3/3 | Cheaper Frost spells, more pulls per drink |
-| 27 | Ice Block | Escape when a pull goes wrong |
-| 28–30 | Precision 3/3 | Fewer resisted Frost Novas on big packs |
-| 31–32 | Arctic Reach 2/2 | Bigger Nova and Cone of Cold, longer Blizzard range |
-| 33–35 | Shatter 3/3 | More crits on frozen targets |
-| 36 | Cold Snap | A second Nova or Ice Block |
-| 37–38 | Fingers of Frost 2/2 | Free shatter windows |
-| 39 | Improved Cone of Cold 1/3 | Reaches 30 points for the bottom row |
-| 40 | Ice Barrier | Absorb shield, +15% Frost damage, no pushback |
-| 41–43 | Arcane Resilience 3/3 | Armor from Intellect (Arcane row 1) |
-| 44–45 | Wand Specialization 2/2 | Finish mobs without spending mana |
-| 46–50 | Arcane Concentration 5/5 | Clearcasting: free damage spells |
-| 51–52 | Missile Barrage 2/2 | Frostbolt procs free, faster Arcane Missiles |
-| 53–54 | Arcane Subtlety 2/2 | Lower target resistances, less Arcane threat |
-| 55 | Arcane Blast | Reaches 15 Arcane points for row 4 |
-| 56–58 | Arcane Meditation 3/3 | Mana regeneration while casting |
-| 59–60 | Improved Cone of Cold 3/3 | Frost 33 |
+| 25–26 | Frost Channeling 3/3 | 19 |
+| 27 | Ice Block | 20 |
+| 28–29 | Arctic Reach 2/2 | 22 |
+| 30–32 | Shatter 3/3 | 25 |
+| 33 | Cold Snap (needed for Ice Barrier) | 26 |
+| 34–37 | Ice Shards 4/5 | 30 |
+| 38 | Ice Barrier | 31 |
+| 39 | Ice Shards 5/5 | 32 |
+| 40–42 | Improved Cone of Cold 3/3 | 35 |
+| 43 | Ice Lance | 36 |
+| 44–45 | Fingers of Frost 2/2 | 38 |
+| 46–60 | Arcane: 5 points in the first row, then Arcane Concentration 5/5; the rest undecided | |
 
-Swaps:
-- Mobs above your level: take Precision at 15–17, before Improved Frost Nova.
-- Mostly solo AoE: drop Frostbite. Its random freezes split a pack you are kiting (ConquestCapped's AoE build skips it). Mostly questing or duo: keep it.
-- Ice Shards: the questing guides take it at 15–28. To fit it, drop Frostbite (and Permafrost, which this order leaves out).
+Open questions:
+- Mana: if Blizzard pulls run dry, Improved Blizzard 1/3 frees 2 points for Frost Channeling, at the cost of the slow.
+- Check the slow per rank of Improved Blizzard on the tooltip.
 
 Pack loop: gather 3–6 mobs (Frostbolt Rank 1 tags cheaply), Frost Nova when they stack on you, step back, Blizzard, Cone of Cold as they arrive, Nova again, finish with Blizzard or Arcane Explosion. Ice Lance anything frozen. Bad pull: Cold Snap for a second Nova, Blink, Ice Block.
 
